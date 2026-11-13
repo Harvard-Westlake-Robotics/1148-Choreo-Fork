@@ -19,7 +19,7 @@ const AnimationMarker: React.FunctionComponent<SvgIconProps> = (props) => {
       aria-hidden="true"
       {...props}
     >
-      <path d="M 24 6 H 8 V 18 L 16 28 L 24 18 Z" fill="currentColor"/>
+      <path d="M 24 6 H 8 V 18 L 16 28 L 24 18 Z" fill="currentColor" />
     </SvgIcon>
   );
 };

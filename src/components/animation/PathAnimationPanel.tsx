@@ -1,13 +1,7 @@
 import { observer } from "mobx-react";
 import { Component } from "react";
 import { doc, uiState } from "../../document/DocumentManager";
-import PathAnimationSlider from "./PathAnimationSlider";
-import IconButton from "@mui/material/IconButton";
-import PlayIcon from "@mui/icons-material/PlayArrow";
-import PauseIcon from "@mui/icons-material/Pause";
 import { autorun } from "mobx";
-import { Tooltip } from "@mui/material";
-import hotkeys from "hotkeys-js";
 
 import styles from "./PathAnimationPanel.module.css";
 import Timeline from "./Timeline";
@@ -78,14 +72,18 @@ class PathAnimationPanel extends Component<Props, State> {
   }
 
   update() {
-    this.setState({...this.state, i: (this.state.i + 1)});
+    this.setState({ ...this.state, i: this.state.i + 1 });
   }
 
   render() {
-    const activePath = doc.pathlist.activePath;
     return (
       <div className={styles.PathAnimationPanel}>
-        <AnimationSidebar running={this.state.running} onStart={() => this.onStart()} onStop={(setZero) => this.onStop(setZero)} update={() => this.update()}></AnimationSidebar>
+        <AnimationSidebar
+          running={this.state.running}
+          onStart={() => this.onStart()}
+          onStop={(setZero) => this.onStop(setZero)}
+          update={() => this.update()}
+        ></AnimationSidebar>
         <Timeline i={this.state.i}></Timeline>
       </div>
     );

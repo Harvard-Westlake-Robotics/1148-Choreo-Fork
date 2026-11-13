@@ -1,4 +1,10 @@
-import { AspectRatio, Close, Gradient, Visibility, SwapVert } from "@mui/icons-material";
+import {
+  AspectRatio,
+  Close,
+  Gradient,
+  Visibility,
+  SwapVert
+} from "@mui/icons-material";
 import {
   IconButton,
   Menu,
