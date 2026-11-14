@@ -95,12 +95,10 @@ class Timeline extends Component<Props, State> {
         </span>
         <div className={styles.TimelineBody}>
           <div
-          ref={this.scrubBarRef}
-          className={styles.AnimationScrubBar}
+            ref={this.scrubBarRef}
+            className={styles.AnimationScrubBar}
           ></div>
-          <div className={styles.PathsContainer}>
-
-          </div>
+          <div className={styles.PathsContainer}></div>
         </div>
       </div>
     );
